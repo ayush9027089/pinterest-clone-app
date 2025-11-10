@@ -1,0 +1,10 @@
+/- login and register screen
+/profile - profile page with boards 
+/feed - with all different pins 
+/save/:pinid - save karenge pin ko kisi board mein 
+/delete/:pinid - delete karenge pin ko kisi board se 
+/logout
+/register
+/login
+/edit
+/upload
